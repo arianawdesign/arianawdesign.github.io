@@ -24,9 +24,18 @@
   max-width: 100%;
 }
 
-#main .framer-HXiqG.framer-qa1dpf {
-  width: min(535px, 100%) !important;
-  height: auto !important;
-  aspect-ratio: 1;
-  margin-inline: auto;
+#__framer-badge-container {
+  display: none !important;
+}
+
+/* Phone: keep the arrow button inside the shorter thumbnail */
+@media (max-width: 809px) {
+  #main .framer-HXiqG .framer-1grqusz {
+    padding: 8px !important;
+  }
+
+  #main .framer-HXiqG .framer-vsx9pj {
+    width: 32px !important;
+    height: 32px !important;
+  }
 }
