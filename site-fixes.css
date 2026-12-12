@@ -1,0 +1,31 @@
+#main .framer-1uq5w8p,
+#main .framer-xkypni,
+#main .framer-v412lr {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+
+#main .framer-1uq5w8p,
+#main .framer-xkypni {
+  width: 100%;
+}
+
+#main .framer-xkypni {
+  justify-items: center;
+}
+
+#main .framer-v412lr {
+  justify-content: center;
+}
+
+#main .framer-1d3qent-container {
+  width: min(1080px, calc(100vw - 40px)) !important;
+  max-width: 100%;
+}
+
+#main .framer-HXiqG.framer-qa1dpf {
+  width: min(535px, 100%) !important;
+  height: auto !important;
+  aspect-ratio: 1;
+}
