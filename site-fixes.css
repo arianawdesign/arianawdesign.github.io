@@ -28,4 +28,5 @@
   width: min(535px, 100%) !important;
   height: auto !important;
   aspect-ratio: 1;
+  margin-inline: auto;
 }
